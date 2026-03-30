@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cisco Packet Tracer Labs - Weakypedia</title>
+    <style>
+        /* General Layout */
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            display: flex;
+            background-color: #f6f6f6;
+            color: #202122;
+        }
+
+        /* Left Sidebar Styling */
+        .sidebar {
+            width: 250px;
+            background-color: #f6f6f6;
+            padding: 20px;
+            border-right: 1px solid #a2a9b1;
+            height: 100vh;
+            position: fixed;
+            overflow-y: auto;
+        }
+
+        .sidebar-logo {
+            font-family: 'Linux Libertine', 'Georgia', serif;
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+
+        .contents-header {
+            font-size: 13px;
+            font-weight: bold;
+            color: #54595d;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar ul li { margin-bottom: 8px; }
+
+        .sidebar ul li a {
+            text-decoration: none;
+            color: #0645ad;
+            font-size: 14px;
+        }
+
+        .sidebar ul li a:hover { text-decoration: underline; }
+
+        .nested { padding-left: 20px; margin-top: 5px; font-size: 13px; }
+
+        /* Main Content Area */
+        .main-content {
+            margin-left: 290px;
+            background-color: #ffffff;
+            padding: 40px 60px;
+            max-width: 1000px;
+            min-height: 100vh;
+            border-left: 1px solid #a2a9b1;
+        }
+
+        .site-subtitle {
+            font-size: 13px;
+            color: #54595d;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-family: 'Linux Libertine', 'Georgia', serif;
+            font-size: 32px;
+            font-weight: normal;
+            margin-bottom: 5px;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #a2a9b1;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-family: 'Linux Libertine', 'Georgia', serif;
+            font-size: 24px;
+            font-weight: normal;
+            border-bottom: 1px solid #a2a9b1;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+
+        h3 { font-family: sans-serif; font-size: 18px; margin-bottom: 5px; font-weight: bold; }
+
+        p { line-height: 1.6; font-size: 15px; text-align: justify; }
+
+        /* Infobox Styling */
+        .infobox {
+            float: right;
+            width: 320px;
+            border: 1px solid #a2a9b1;
+            background-color: #ffffff;
+            margin-left: 20px;
+            margin-bottom: 20px;
+            padding: 1px;
+        }
+
+        .infobox-header {
+            background-color: #cedff2;
+            text-align: center;
+            font-weight: bold;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        .infobox-image-container {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .infobox-image-container img {
+            max-width: 150px;
+            height: auto;
+        }
+
+        .infobox-table {
+            width: 100%;
+            font-size: 12px;
+            border-collapse: collapse;
+        }
+
+        .infobox-table td {
+            padding: 8px;
+            border-top: 1px solid #f0f0f0;
+        }
+
+        .label { font-weight: bold; width: 45%; }
+
+        .external-link { color: #0645ad; text-decoration: none; }
+        .external-link:hover { text-decoration: underline; }
+
+    </style>
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <div class="sidebar-logo">Weakypedia</div>
+        <div class="contents-header">Contents</div>
+        <ul>
+            <li><a href="#abstract">Abstract</a></li>
+            <li><a href="#foundations">1 Foundation Labs</a>
+                <ul class="nested">
+                    <li><a href="#p2p">1.1 Peer-to-Peer Basics</a></li>
+                    <li><a href="#modular">1.2 Modular Lab Series</a></li>
+                </ul>
+            </li>
+            <li><a href="#services">2 Network Services</a>
+                <ul class="nested">
+                    <li><a href="#http">2.1 HTTP Server Simulation</a></li>
+                    <li><a href="#wireless">2.2 Wireless Infrastructure</a></li>
+                </ul>
+            </li>
+            <li><a href="#enterprise">3 Enterprise Implementation</a></li>
+            <li><a href="#repository">4 Lab Archives</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="site-subtitle">From Weakypedia, the free project encyclopedia</div>
+        <h1>Cisco Packet Tracer Laboratory & Enterprise Design</h1>
+        <hr>
+
+        <p>
+            <b>Cisco Packet Tracer</b> is a powerful network simulation tool used to visualize and configure virtual networking devices. This collection of laboratories documents the transition from fundamental connectivity to <b>Secure Enterprise Network Implementations</b>, covering Layer 2 switching, Layer 3 routing, and wireless integration.
+        </p>
+
+        <!-- Infobox -->
+        <aside class="infobox">
+            <div class="infobox-header">Simulation Specs</div>
+            <div class="infobox-image-container">
+                <img src="cisco-packet-tracer.png" alt="Cisco Packet Tracer Logo">
+                <p style="font-size: 11px; color: #555; margin-top: 5px;">Cisco Systems Networking Simulator</p>
+            </div>
+            <table class="infobox-table">
+                <tr><td class="label">Developer</td><td>Vishal R</td></tr>
+                <tr><td class="label">Architecture</td><td>Three-Tier / Core-Dist-Access</td></tr>
+                <tr><td class="label">Key Hardware</td><td>ISR 4321, 2960 Switches</td></tr>
+                <tr><td class="label">Key Protocols</td><td>VLAN, STP, OSPF, DHCP</td></tr>
+                <tr><td class="label">Security</td><td>Port Security, WPA2-PSK</td></tr>
+            </table>
+        </aside>
+
+        <h2 id="abstract">Abstract</h2>
+        <p>
+            The project series aims to provide hands-on mastery of networking hardware and logical configurations. Starting with simple <b>End-to-End connectivity</b>, the series evolves into simulating specialized services such as <b>Web Hosting (HTTP)</b> and <b>Enterprise Wireless</b>, culminating in a fully hardened and secure enterprise-grade architecture.
+        </p>
+
+        <h2 id="foundations">1. Foundation Labs</h2>
+        
+        <h3 id="p2p">1.1 Peer-to-Peer Connectivity</h3>
+        <p>The first experiment demonstrates the most basic form of networking: establishing a direct connection between two personal computers using an Ethernet crossover cable. <a href="https://github.com/Vishalrsjce/-Establish-Connection-Between-Two-PCs." class="external-link">[Source: Two PC Connection]</a></p>
+
+        <h3 id="modular">1.2 Modular Laboratory Series</h3>
+        <p>A comprehensive three-part series focusing on building local area networks (LANs) and understanding the Packet Tracer interface.
+            <br>
+            <a href="https://github.com/Vishalrsjce/Packet-Tracer-Laboratory" class="external-link">Part 1</a> | 
+            <a href="https://github.com/Vishalrsjce/Packet-Tracer-Laboratory-part-2" class="external-link">Part 2</a> | 
+            <a href="https://github.com/Vishalrsjce/Packet-Tracer-Laboratory-part-3" class="external-link">Part 3</a>
+        </p>
+
+        <h2 id="services">2. Network Services & Simulation</h2>
+        
+        <h3 id="http">2.1 HTTP Server Simulation</h3>
+        <p>This lab focuses on the Application Layer, configuring a dedicated server to host web services and verifying access via internal clients. <a href="https://github.com/Vishalrsjce/Network-Configuration-for-Simulate-HTTP-Server" class="external-link">[Source: HTTP Simulation]</a></p>
+
+        <h3 id="wireless">2.2 Wireless Infrastructure</h3>
+        <p>Design and implementation of a wireless local area network (WLAN) using <b>Access Points</b> and centralized controllers to provide secure mobility for end devices. <a href="https://github.com/Vishalrsjce/Wireless-Connections-with-Access-Point-in-Cisco-Packet-Tracer" class="external-link">[Source: Wireless Connections]</a></p>
+
+        <h2 id="enterprise">3. Secure Enterprise Implementation</h2>
+        <p>
+            The <b>Secure Enterprise Network Implementation</b> is the capstone project of this series. It features a hierarchical design including VLAN segmentation, Inter-VLAN routing, and hardened security measures to protect the enterprise perimeter and internal data. 
+            <br>
+            <a href="https://github.com/Vishalrsjce/SECURE-ENTERPRISE-NETWORK-IMPLEMENTATION-IN-CISCO-PACKET-TRACER" class="external-link">[Source: Secure Enterprise Project]</a>
+        </p>
+
+        <h2 id="repository">4. Lab Archives</h2>
+        <p>
+            For access to all `.pkt` simulation files and detailed documentation, visit the master repository link:
+            <br>
+            <a href="https://github.com/Vishalrsjce/CISCO_Packet_Tracer_Files_Link" class="external-link">Master Link: Cisco Packet Tracer Files</a>
+        </p>
+
+        <!-- Final Output Image -->
+        <div style="text-align: center; margin-top: 40px; border: 1px solid #ccc; padding: 15px; background: #fdfdfd;">
+            <img src="Packet_Tracer_Topology.png" style="width: 100%; max-width: 800px;" alt="Packet Tracer Enterprise Topology">
+            <p style="font-style: italic; font-size: 13px; color: #54595d; margin-top: 10px;">Fig 4.1: Secure Enterprise Topology featuring multiple subnets, wireless zones, and redundant server farms.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
